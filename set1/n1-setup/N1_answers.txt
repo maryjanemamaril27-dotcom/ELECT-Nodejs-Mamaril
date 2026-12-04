@@ -1,0 +1,28 @@
+N1 – PROJECT SETUP AND PACKAGE MANAGEMENT
+
+MARY JANE DG. MAMARIL
+IV-BSIT C | ELEC 3 | N1
+
+name
+majane-n1-practice is the label npm uses for this project. It is separate from the filename of the program.
+
+version
+The release starts at 1.0.0. Updating this value helps distinguish later releases from this one.
+
+description
+This field tells a reader that the project is a small date-reporting exercise using dayjs.
+
+main
+index.js is the entry file listed for a project that imports this package. The main field does not create the npm start command.
+
+scripts
+The start shortcut launches the program. The format shortcut is used with npm run format to tidy the source.
+
+dependencies
+dayjs is listed here because the program needs it to produce the formatted study-session date.
+
+devDependencies
+prettier is a tool for editing and formatting code. The date report does not import it, so it is a development dependency.
+
+node_modules
+npm puts installed package code in this folder. It can be recreated with npm ci, using the dependency versions recorded in package-lock.json. Leaving it out of the repository saves space and avoids uploading a generated installation.
