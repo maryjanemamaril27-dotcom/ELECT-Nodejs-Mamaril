@@ -1,0 +1,76 @@
+{
+  "info": {
+    "name": "Majane N5 books",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "List",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:8001/api/books"
+      }
+    },
+    {
+      "name": "Find one",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:8001/api/books/1"
+      }
+    },
+    {
+      "name": "Create",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://localhost:8001/api/books",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\": \"Practice item\", \"author\": \"New Author\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Update",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://localhost:8001/api/books/1",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\": \"Practice item\", \"author\": \"New Author\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Delete",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": "http://localhost:8001/api/books/2"
+      }
+    }
+  ]
+}
