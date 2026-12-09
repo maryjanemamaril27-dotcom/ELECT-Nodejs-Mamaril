@@ -1,0 +1,4 @@
+Majane [MARY JANE DG. MAMARIL] | IV-BSIT C
+
+Middleware
+A middleware function receives the request, response and a way to continue. Majane's logRequest function builds a line containing method, URL and time. It prints the line before any book endpoint is processed. Calling next() moves execution to useJson. useJson sets the JSON response header and calls next() again. Finally the book route validates data or retrieves items and returns its response. The order matters because common setup must happen before the response is sent.
